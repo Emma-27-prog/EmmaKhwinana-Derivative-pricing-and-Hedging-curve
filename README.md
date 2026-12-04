@@ -1,5 +1,5 @@
 # EmmaKhwinana-Derivative-pricing-and-Hedging-curve
-Pricing European options using Black-Scholes, Binomial Tree and Monte Carlo : Option pricing and Hedging
+Pricing European options using Black-Scholes, Binomial Tree and Monte Carlo : Option pricing and Hedging using python 
 
 I built this to understand how options are priced. I used 3 different methods and they all gave almost the same answer
 
