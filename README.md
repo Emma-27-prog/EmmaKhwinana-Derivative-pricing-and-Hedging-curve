@@ -3,7 +3,7 @@ Pricing European options using Black-Scholes, Binomial Tree and Monte Carlo : Op
 
 I built this to understand how options are priced. I used 3 different methods and they all gave almost the same answer
 
-# My example: Stock price(S) = 100, Strike(K) = 100, Time = 1 year, Interest rate(r) = 5%, Volatility(sigma) = 20%
+My example: Stock price(S) = 100, Strike(K) = 100, Time = 1 year, Interest rate(r) = 5%, Volatility(sigma) = 20%
 
 # 1. What is an Option?
 
