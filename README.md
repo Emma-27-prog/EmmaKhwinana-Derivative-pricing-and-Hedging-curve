@@ -36,7 +36,8 @@ The more simulations we do, the closer it gets to Black-Scholes
 
 # 5. Hedging & Greeks - How Do We Protect Ourselves? - Managing the risk 
 
-Delta = 0.637 - If I sell 1 call, I buy 0.637 shares to stay safe
+Delta call = 0.637 - If I sell 1 call, I buy 0.637 shares to stay safe
+Delta Put = -0.363
 Gamma = 0.0188 - How fast Delta changes when price moves
 Vega = 0.375 - How much price changes if volatility moves 1%
 Theta call per day = -0.0176, put = -0.0045 per day:How much value we lose each day just because time passes
