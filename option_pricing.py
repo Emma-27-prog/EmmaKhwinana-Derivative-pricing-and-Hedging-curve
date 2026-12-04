@@ -23,7 +23,7 @@ def binomial_put(S, K, T, r, sigma, N=100):
     u = math.exp(sigma * math.sqrt(dt))
     d = 1 / u
     p = (math.exp(r * dt) - d) / (u - d)
- prices = [S * (u**j) * (d**(N - j)) for j in range(N + 1)]
+    prices = [S * (u**j) * (d**(N - j)) for j in range(N + 1)]
     values = [max(K - price, 0) for price in prices]
     for i in range(N - 1, -1, -1):
         values = [math.exp(-r * dt) * (p * values[j+1] + (1 - p) * values[j]) for j in range(i + 1)]
@@ -76,3 +76,5 @@ print("Call Delta:", round(call_delta,3), " Put Delta:", round(put_delta,3))
 print("Gamma:", round(gamma,4))
 print("Vega (per 1% vol):", round(vega/100,3))
 print("Theta Call per day:", round(theta_call/365,4), " Put per day:", round(theta_put/365,4))
+
+ 
